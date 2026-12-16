@@ -8,6 +8,9 @@
   <br/>
 
   <div>
+    <a href="https://yeedochi.github.io/">
+      <img src="https://img.shields.io/badge/Portfolio-00b5b8?style=flat-square&logo=githubpages&logoColor=white"/>
+    </a>
     <a href="mailto:ghksqkdwod0@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=Gmail&logoColor=white"/>
     </a>
